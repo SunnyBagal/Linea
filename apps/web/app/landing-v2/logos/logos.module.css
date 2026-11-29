@@ -1,0 +1,84 @@
+/* Logo comparison page. Colour tokens and fonts come from the landing page's .page wrapper. */
+
+.wrap { max-width: 1180px; margin: 0 auto; padding: 36px 24px 120px; }
+.back { font-size: 14px; color: var(--ink-3); transition: color 0.2s; }
+.back:hover { color: var(--ink); }
+.h1 {
+  margin: 34px 0 0;
+  font-family: var(--f-display); font-weight: 600; font-size: clamp(36px, 5vw, 60px); line-height: 1.05;
+  letter-spacing: -0.02em; font-variation-settings: "INFM" 25;
+}
+.lede { max-width: 640px; margin: 16px 0 0; font-size: 17px; color: var(--ink-2); }
+
+.grid { margin-top: 44px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.card {
+  display: flex; flex-direction: column;
+  border-radius: 20px; border: 1px solid var(--line-2);
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  overflow: hidden;
+  animation: cardIn 0.8s var(--ease) both;
+  transition: border-color 0.3s, transform 0.3s var(--ease);
+}
+.card:hover { border-color: rgba(166, 255, 94, 0.3); transform: translateY(-3px); }
+@keyframes cardIn { from { opacity: 0; transform: translateY(20px); } }
+
+.stage {
+  position: relative; display: grid; place-items: center;
+  height: 250px; border: 0; border-bottom: 1px solid var(--line); cursor: pointer;
+  background:
+    radial-gradient(260px 180px at 50% 50%, rgba(166, 255, 94, 0.07), transparent 70%),
+    radial-gradient(circle, rgba(236, 235, 228, 0.1) 1px, transparent 1.3px) 0 0 / 18px 18px,
+    #0e1110;
+}
+.replay {
+  position: absolute; right: 14px; bottom: 12px;
+  font-family: var(--f-mono); font-size: 11px; color: var(--ink-3);
+  opacity: 0; transition: opacity 0.2s;
+}
+.stage:hover .replay, .stage:focus-visible .replay { opacity: 1; }
+
+.body { padding: 24px 26px 26px; display: flex; flex-direction: column; flex: 1; }
+.titleRow { display: flex; align-items: baseline; gap: 12px; }
+.num { font-family: var(--f-mono); font-size: 12px; color: var(--ink-3); }
+.name { margin: 0; font-family: var(--f-display); font-weight: 700; font-size: 30px; line-height: 1; font-variation-settings: "INFM" 40; }
+.current {
+  margin-left: auto; align-self: center;
+  font-family: var(--f-mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--lime); background: var(--lime-dim); padding: 3px 9px; border-radius: 999px;
+}
+.idea { margin: 10px 0 0; font-size: 17px; font-weight: 500; color: var(--ink); }
+.why { margin: 8px 0 0; font-size: 14.5px; line-height: 1.6; color: var(--ink-2); }
+
+.ladder { display: flex; align-items: flex-end; gap: 22px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.rung { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.rung span { font-family: var(--f-mono); font-size: 10.5px; color: var(--ink-3); }
+.rungBox { display: grid; place-items: end center; height: 64px; }
+
+.contexts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 18px; }
+.tab {
+  display: flex; align-items: center; gap: 8px;
+  padding: 7px 12px 7px 10px; border-radius: 9px 9px 0 0;
+  background: #202522; border: 1px solid var(--line-2); border-bottom-color: transparent;
+  font-size: 12.5px; color: var(--ink-2);
+}
+.tab img { display: block; border-radius: 3px; }
+.tab i { font-style: normal; margin-left: 10px; color: var(--ink-3); }
+.onDark, .onLight { padding: 8px 14px; border-radius: 12px; }
+.onDark { background: #0c0e0d; border: 1px solid var(--line-2); }
+.onLight { background: #f6f5f0; border: 1px solid #f6f5f0; }
+
+.preview {
+  margin-top: auto; padding-top: 22px;
+  display: inline-flex; align-items: center; gap: 6px; align-self: flex-start;
+  font-weight: 600; font-size: 14.5px; color: var(--lime) !important;
+}
+.preview span { transition: transform 0.2s; }
+.preview:hover span { transform: translateX(4px); }
+
+@media (max-width: 880px) {
+  .grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .ladder { gap: 16px; }
+  .body { padding: 20px; }
+}
