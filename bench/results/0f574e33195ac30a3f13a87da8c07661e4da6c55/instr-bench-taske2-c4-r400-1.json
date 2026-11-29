@@ -1,0 +1,719 @@
+{
+  "runTag": "taske2-c4-r400-1",
+  "spikesOver30ms": [
+    {
+      "wallSendT": 1787478274848,
+      "latencyMs": 34.08
+    },
+    {
+      "wallSendT": 1787478274851,
+      "latencyMs": 41.69
+    },
+    {
+      "wallSendT": 1787478274854,
+      "latencyMs": 43.54
+    },
+    {
+      "wallSendT": 1787478274860,
+      "latencyMs": 38.36
+    },
+    {
+      "wallSendT": 1787478274862,
+      "latencyMs": 40.33
+    },
+    {
+      "wallSendT": 1787478274860,
+      "latencyMs": 44.97
+    },
+    {
+      "wallSendT": 1787478274865,
+      "latencyMs": 42.2
+    },
+    {
+      "wallSendT": 1787478274877,
+      "latencyMs": 31.38
+    },
+    {
+      "wallSendT": 1787478274882,
+      "latencyMs": 30.05
+    },
+    {
+      "wallSendT": 1787478274874,
+      "latencyMs": 39.23
+    },
+    {
+      "wallSendT": 1787478274880,
+      "latencyMs": 35.36
+    },
+    {
+      "wallSendT": 1787478274888,
+      "latencyMs": 30.23
+    },
+    {
+      "wallSendT": 1787478274860,
+      "latencyMs": 69.06
+    },
+    {
+      "wallSendT": 1787478274898,
+      "latencyMs": 33.33
+    },
+    {
+      "wallSendT": 1787478274903,
+      "latencyMs": 36.79
+    },
+    {
+      "wallSendT": 1787478274892,
+      "latencyMs": 54.36
+    },
+    {
+      "wallSendT": 1787478274905,
+      "latencyMs": 42.71
+    },
+    {
+      "wallSendT": 1787478283639,
+      "latencyMs": 33.35
+    },
+    {
+      "wallSendT": 1787478283639,
+      "latencyMs": 34.44
+    },
+    {
+      "wallSendT": 1787478300118,
+      "latencyMs": 31.37
+    },
+    {
+      "wallSendT": 1787478300577,
+      "latencyMs": 43.67
+    },
+    {
+      "wallSendT": 1787478300581,
+      "latencyMs": 40.58
+    },
+    {
+      "wallSendT": 1787478300584,
+      "latencyMs": 40.93
+    },
+    {
+      "wallSendT": 1787478300588,
+      "latencyMs": 41.38
+    },
+    {
+      "wallSendT": 1787478300584,
+      "latencyMs": 46.33
+    },
+    {
+      "wallSendT": 1787478300590,
+      "latencyMs": 56.83
+    },
+    {
+      "wallSendT": 1787478300623,
+      "latencyMs": 30.29
+    },
+    {
+      "wallSendT": 1787478300623,
+      "latencyMs": 32.33
+    },
+    {
+      "wallSendT": 1787478300623,
+      "latencyMs": 33.54
+    },
+    {
+      "wallSendT": 1787478300623,
+      "latencyMs": 34.71
+    },
+    {
+      "wallSendT": 1787478300623,
+      "latencyMs": 38.25
+    },
+    {
+      "wallSendT": 1787478300623,
+      "latencyMs": 42.63
+    },
+    {
+      "wallSendT": 1787478300636,
+      "latencyMs": 36.11
+    },
+    {
+      "wallSendT": 1787478300639,
+      "latencyMs": 35.08
+    },
+    {
+      "wallSendT": 1787478300632,
+      "latencyMs": 46.12
+    },
+    {
+      "wallSendT": 1787478313137,
+      "latencyMs": 35.71
+    },
+    {
+      "wallSendT": 1787478313131,
+      "latencyMs": 44.01
+    },
+    {
+      "wallSendT": 1787478313134,
+      "latencyMs": 42.09
+    },
+    {
+      "wallSendT": 1787478313144,
+      "latencyMs": 35
+    },
+    {
+      "wallSendT": 1787478313151,
+      "latencyMs": 34.25
+    },
+    {
+      "wallSendT": 1787478313141,
+      "latencyMs": 49.12
+    },
+    {
+      "wallSendT": 1787478313158,
+      "latencyMs": 33.06
+    },
+    {
+      "wallSendT": 1787478313147,
+      "latencyMs": 45.81
+    },
+    {
+      "wallSendT": 1787478313137,
+      "latencyMs": 56.65
+    },
+    {
+      "wallSendT": 1787478313166,
+      "latencyMs": 30.51
+    },
+    {
+      "wallSendT": 1787478313149,
+      "latencyMs": 49.12
+    },
+    {
+      "wallSendT": 1787478313163,
+      "latencyMs": 40.07
+    },
+    {
+      "wallSendT": 1787478313175,
+      "latencyMs": 32.87
+    },
+    {
+      "wallSendT": 1787478322503,
+      "latencyMs": 31
+    },
+    {
+      "wallSendT": 1787478322506,
+      "latencyMs": 42.17
+    },
+    {
+      "wallSendT": 1787478322517,
+      "latencyMs": 35.07
+    },
+    {
+      "wallSendT": 1787478322527,
+      "latencyMs": 33.25
+    },
+    {
+      "wallSendT": 1787478322522,
+      "latencyMs": 43.14
+    },
+    {
+      "wallSendT": 1787478322508,
+      "latencyMs": 59.31
+    },
+    {
+      "wallSendT": 1787478322539,
+      "latencyMs": 33.67
+    },
+    {
+      "wallSendT": 1787478322514,
+      "latencyMs": 61.41
+    },
+    {
+      "wallSendT": 1787478322524,
+      "latencyMs": 56.86
+    },
+    {
+      "wallSendT": 1787478322533,
+      "latencyMs": 51.79
+    },
+    {
+      "wallSendT": 1787478322522,
+      "latencyMs": 67.58
+    },
+    {
+      "wallSendT": 1787478322511,
+      "latencyMs": 79.67
+    },
+    {
+      "wallSendT": 1787478322548,
+      "latencyMs": 45.41
+    },
+    {
+      "wallSendT": 1787478322551,
+      "latencyMs": 43.5
+    },
+    {
+      "wallSendT": 1787478322548,
+      "latencyMs": 48.15
+    },
+    {
+      "wallSendT": 1787478322561,
+      "latencyMs": 37.14
+    },
+    {
+      "wallSendT": 1787478322553,
+      "latencyMs": 45.74
+    },
+    {
+      "wallSendT": 1787478322542,
+      "latencyMs": 59.35
+    },
+    {
+      "wallSendT": 1787478322569,
+      "latencyMs": 33.53
+    },
+    {
+      "wallSendT": 1787478322530,
+      "latencyMs": 75.16
+    },
+    {
+      "wallSendT": 1787478322572,
+      "latencyMs": 34.6
+    },
+    {
+      "wallSendT": 1787478322559,
+      "latencyMs": 48.83
+    },
+    {
+      "wallSendT": 1787478322556,
+      "latencyMs": 52.75
+    },
+    {
+      "wallSendT": 1787478322575,
+      "latencyMs": 34.68
+    },
+    {
+      "wallSendT": 1787478322544,
+      "latencyMs": 67.92
+    },
+    {
+      "wallSendT": 1787478322563,
+      "latencyMs": 50.11
+    },
+    {
+      "wallSendT": 1787478322581,
+      "latencyMs": 33.61
+    },
+    {
+      "wallSendT": 1787478322587,
+      "latencyMs": 30.45
+    },
+    {
+      "wallSendT": 1787478322536,
+      "latencyMs": 83.45
+    },
+    {
+      "wallSendT": 1787478322579,
+      "latencyMs": 41.98
+    },
+    {
+      "wallSendT": 1787478322574,
+      "latencyMs": 48.13
+    },
+    {
+      "wallSendT": 1787478322585,
+      "latencyMs": 38.63
+    },
+    {
+      "wallSendT": 1787478322592,
+      "latencyMs": 35.32
+    },
+    {
+      "wallSendT": 1787478322592,
+      "latencyMs": 36.56
+    },
+    {
+      "wallSendT": 1787478322596,
+      "latencyMs": 37.41
+    },
+    {
+      "wallSendT": 1787478322583,
+      "latencyMs": 56.11
+    },
+    {
+      "wallSendT": 1787478322611,
+      "latencyMs": 33.98
+    },
+    {
+      "wallSendT": 1787478322566,
+      "latencyMs": 81.99
+    },
+    {
+      "wallSendT": 1787478322619,
+      "latencyMs": 30.45
+    },
+    {
+      "wallSendT": 1787478322623,
+      "latencyMs": 30.22
+    }
+  ],
+  "pgStatSamples": [
+    {
+      "wallT": 1787478265209,
+      "xactCommit": 916473,
+      "blksRead": 303,
+      "blksHit": 31880552
+    },
+    {
+      "wallT": 1787478266207,
+      "xactCommit": 916772,
+      "blksRead": 309,
+      "blksHit": 31945077
+    },
+    {
+      "wallT": 1787478267207,
+      "xactCommit": 917011,
+      "blksRead": 309,
+      "blksHit": 31953448
+    },
+    {
+      "wallT": 1787478268208,
+      "xactCommit": 917464,
+      "blksRead": 309,
+      "blksHit": 31969323
+    },
+    {
+      "wallT": 1787478269208,
+      "xactCommit": 917968,
+      "blksRead": 309,
+      "blksHit": 31987619
+    },
+    {
+      "wallT": 1787478270208,
+      "xactCommit": 918363,
+      "blksRead": 309,
+      "blksHit": 32001578
+    },
+    {
+      "wallT": 1787478271209,
+      "xactCommit": 918727,
+      "blksRead": 309,
+      "blksHit": 32017427
+    },
+    {
+      "wallT": 1787478272209,
+      "xactCommit": 918995,
+      "blksRead": 309,
+      "blksHit": 32027347
+    },
+    {
+      "wallT": 1787478273210,
+      "xactCommit": 919637,
+      "blksRead": 309,
+      "blksHit": 32050819
+    },
+    {
+      "wallT": 1787478274209,
+      "xactCommit": 920010,
+      "blksRead": 309,
+      "blksHit": 32064343
+    },
+    {
+      "wallT": 1787478275209,
+      "xactCommit": 920238,
+      "blksRead": 309,
+      "blksHit": 32072889
+    },
+    {
+      "wallT": 1787478276210,
+      "xactCommit": 920721,
+      "blksRead": 309,
+      "blksHit": 32087833
+    },
+    {
+      "wallT": 1787478277212,
+      "xactCommit": 920986,
+      "blksRead": 309,
+      "blksHit": 32095760
+    },
+    {
+      "wallT": 1787478278211,
+      "xactCommit": 921474,
+      "blksRead": 309,
+      "blksHit": 32110309
+    },
+    {
+      "wallT": 1787478279212,
+      "xactCommit": 921849,
+      "blksRead": 309,
+      "blksHit": 32121473
+    },
+    {
+      "wallT": 1787478280212,
+      "xactCommit": 922239,
+      "blksRead": 309,
+      "blksHit": 32132963
+    },
+    {
+      "wallT": 1787478281214,
+      "xactCommit": 922757,
+      "blksRead": 309,
+      "blksHit": 32148303
+    },
+    {
+      "wallT": 1787478282213,
+      "xactCommit": 923142,
+      "blksRead": 309,
+      "blksHit": 32159770
+    },
+    {
+      "wallT": 1787478283213,
+      "xactCommit": 923370,
+      "blksRead": 309,
+      "blksHit": 32166800
+    },
+    {
+      "wallT": 1787478284215,
+      "xactCommit": 923984,
+      "blksRead": 309,
+      "blksHit": 32186364
+    },
+    {
+      "wallT": 1787478285214,
+      "xactCommit": 924279,
+      "blksRead": 309,
+      "blksHit": 32195155
+    },
+    {
+      "wallT": 1787478286214,
+      "xactCommit": 924855,
+      "blksRead": 309,
+      "blksHit": 32212224
+    },
+    {
+      "wallT": 1787478287213,
+      "xactCommit": 925117,
+      "blksRead": 309,
+      "blksHit": 32220022
+    },
+    {
+      "wallT": 1787478288213,
+      "xactCommit": 925619,
+      "blksRead": 309,
+      "blksHit": 32234947
+    },
+    {
+      "wallT": 1787478289215,
+      "xactCommit": 926043,
+      "blksRead": 309,
+      "blksHit": 32247365
+    },
+    {
+      "wallT": 1787478290213,
+      "xactCommit": 926455,
+      "blksRead": 309,
+      "blksHit": 32259633
+    },
+    {
+      "wallT": 1787478291213,
+      "xactCommit": 926726,
+      "blksRead": 309,
+      "blksHit": 32267760
+    },
+    {
+      "wallT": 1787478292214,
+      "xactCommit": 927154,
+      "blksRead": 309,
+      "blksHit": 32280345
+    },
+    {
+      "wallT": 1787478293214,
+      "xactCommit": 927579,
+      "blksRead": 309,
+      "blksHit": 32293029
+    },
+    {
+      "wallT": 1787478294214,
+      "xactCommit": 927940,
+      "blksRead": 309,
+      "blksHit": 32303739
+    },
+    {
+      "wallT": 1787478295216,
+      "xactCommit": 928519,
+      "blksRead": 309,
+      "blksHit": 32320866
+    },
+    {
+      "wallT": 1787478296216,
+      "xactCommit": 928800,
+      "blksRead": 309,
+      "blksHit": 32329265
+    },
+    {
+      "wallT": 1787478297215,
+      "xactCommit": 929187,
+      "blksRead": 309,
+      "blksHit": 32340778
+    },
+    {
+      "wallT": 1787478298216,
+      "xactCommit": 929640,
+      "blksRead": 309,
+      "blksHit": 32354207
+    },
+    {
+      "wallT": 1787478299216,
+      "xactCommit": 929929,
+      "blksRead": 309,
+      "blksHit": 32362881
+    },
+    {
+      "wallT": 1787478300217,
+      "xactCommit": 930350,
+      "blksRead": 309,
+      "blksHit": 32375372
+    },
+    {
+      "wallT": 1787478301216,
+      "xactCommit": 930745,
+      "blksRead": 309,
+      "blksHit": 32387397
+    },
+    {
+      "wallT": 1787478302216,
+      "xactCommit": 931023,
+      "blksRead": 309,
+      "blksHit": 32397150
+    },
+    {
+      "wallT": 1787478303217,
+      "xactCommit": 931509,
+      "blksRead": 309,
+      "blksHit": 32412080
+    },
+    {
+      "wallT": 1787478304218,
+      "xactCommit": 931972,
+      "blksRead": 309,
+      "blksHit": 32426335
+    },
+    {
+      "wallT": 1787478305217,
+      "xactCommit": 932296,
+      "blksRead": 309,
+      "blksHit": 32436355
+    },
+    {
+      "wallT": 1787478306219,
+      "xactCommit": 932571,
+      "blksRead": 309,
+      "blksHit": 32444847
+    },
+    {
+      "wallT": 1787478307218,
+      "xactCommit": 933179,
+      "blksRead": 309,
+      "blksHit": 32463988
+    },
+    {
+      "wallT": 1787478308218,
+      "xactCommit": 933527,
+      "blksRead": 309,
+      "blksHit": 32474619
+    },
+    {
+      "wallT": 1787478309219,
+      "xactCommit": 933727,
+      "blksRead": 309,
+      "blksHit": 32480796
+    },
+    {
+      "wallT": 1787478310218,
+      "xactCommit": 934225,
+      "blksRead": 309,
+      "blksHit": 32496146
+    },
+    {
+      "wallT": 1787478311218,
+      "xactCommit": 934780,
+      "blksRead": 309,
+      "blksHit": 32514577
+    },
+    {
+      "wallT": 1787478312219,
+      "xactCommit": 935081,
+      "blksRead": 309,
+      "blksHit": 32524078
+    },
+    {
+      "wallT": 1787478313219,
+      "xactCommit": 935640,
+      "blksRead": 309,
+      "blksHit": 32556093
+    },
+    {
+      "wallT": 1787478314219,
+      "xactCommit": 936087,
+      "blksRead": 309,
+      "blksHit": 32567709
+    },
+    {
+      "wallT": 1787478315220,
+      "xactCommit": 936428,
+      "blksRead": 309,
+      "blksHit": 32576268
+    },
+    {
+      "wallT": 1787478316220,
+      "xactCommit": 936705,
+      "blksRead": 309,
+      "blksHit": 32582831
+    },
+    {
+      "wallT": 1787478317220,
+      "xactCommit": 937147,
+      "blksRead": 309,
+      "blksHit": 32593433
+    },
+    {
+      "wallT": 1787478318220,
+      "xactCommit": 937553,
+      "blksRead": 309,
+      "blksHit": 32603177
+    },
+    {
+      "wallT": 1787478319221,
+      "xactCommit": 938078,
+      "blksRead": 309,
+      "blksHit": 32615885
+    },
+    {
+      "wallT": 1787478320220,
+      "xactCommit": 938468,
+      "blksRead": 309,
+      "blksHit": 32625295
+    },
+    {
+      "wallT": 1787478321222,
+      "xactCommit": 938863,
+      "blksRead": 309,
+      "blksHit": 32634735
+    },
+    {
+      "wallT": 1787478322221,
+      "xactCommit": 939277,
+      "blksRead": 309,
+      "blksHit": 32644620
+    },
+    {
+      "wallT": 1787478323222,
+      "xactCommit": 939532,
+      "blksRead": 309,
+      "blksHit": 32652276
+    },
+    {
+      "wallT": 1787478324222,
+      "xactCommit": 939865,
+      "blksRead": 309,
+      "blksHit": 32660945
+    }
+  ]
+}

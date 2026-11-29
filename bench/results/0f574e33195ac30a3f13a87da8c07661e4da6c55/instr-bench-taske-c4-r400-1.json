@@ -1,0 +1,1266 @@
+{
+  "runTag": "taske-c4-r400-1",
+  "spikesOver30ms": [
+    {
+      "wallSendT": 1787478080096,
+      "latencyMs": 36.4
+    },
+    {
+      "wallSendT": 1787478080105,
+      "latencyMs": 37.14
+    },
+    {
+      "wallSendT": 1787478081637,
+      "latencyMs": 33.02
+    },
+    {
+      "wallSendT": 1787478081641,
+      "latencyMs": 41.35
+    },
+    {
+      "wallSendT": 1787478081643,
+      "latencyMs": 90.91
+    },
+    {
+      "wallSendT": 1787478081655,
+      "latencyMs": 86.58
+    },
+    {
+      "wallSendT": 1787478081647,
+      "latencyMs": 99.43
+    },
+    {
+      "wallSendT": 1787478081651,
+      "latencyMs": 97.59
+    },
+    {
+      "wallSendT": 1787478081643,
+      "latencyMs": 107.3
+    },
+    {
+      "wallSendT": 1787478081677,
+      "latencyMs": 75.68
+    },
+    {
+      "wallSendT": 1787478081657,
+      "latencyMs": 97.03
+    },
+    {
+      "wallSendT": 1787478081666,
+      "latencyMs": 93.28
+    },
+    {
+      "wallSendT": 1787478081660,
+      "latencyMs": 101.61
+    },
+    {
+      "wallSendT": 1787478081680,
+      "latencyMs": 91.34
+    },
+    {
+      "wallSendT": 1787478081677,
+      "latencyMs": 97.54
+    },
+    {
+      "wallSendT": 1787478081655,
+      "latencyMs": 121.7
+    },
+    {
+      "wallSendT": 1787478081686,
+      "latencyMs": 93.65
+    },
+    {
+      "wallSendT": 1787478081669,
+      "latencyMs": 112.37
+    },
+    {
+      "wallSendT": 1787478081663,
+      "latencyMs": 119.77
+    },
+    {
+      "wallSendT": 1787478081680,
+      "latencyMs": 104.62
+    },
+    {
+      "wallSendT": 1787478081692,
+      "latencyMs": 94.85
+    },
+    {
+      "wallSendT": 1787478081703,
+      "latencyMs": 86.87
+    },
+    {
+      "wallSendT": 1787478081716,
+      "latencyMs": 78.8
+    },
+    {
+      "wallSendT": 1787478081683,
+      "latencyMs": 113.22
+    },
+    {
+      "wallSendT": 1787478081677,
+      "latencyMs": 121.1
+    },
+    {
+      "wallSendT": 1787478081730,
+      "latencyMs": 70.4
+    },
+    {
+      "wallSendT": 1787478081730,
+      "latencyMs": 72.32
+    },
+    {
+      "wallSendT": 1787478081730,
+      "latencyMs": 73.69
+    },
+    {
+      "wallSendT": 1787478081706,
+      "latencyMs": 99.48
+    },
+    {
+      "wallSendT": 1787478081703,
+      "latencyMs": 108.65
+    },
+    {
+      "wallSendT": 1787478081733,
+      "latencyMs": 80.75
+    },
+    {
+      "wallSendT": 1787478081732,
+      "latencyMs": 84.16
+    },
+    {
+      "wallSendT": 1787478081734,
+      "latencyMs": 85.5
+    },
+    {
+      "wallSendT": 1787478081734,
+      "latencyMs": 86.66
+    },
+    {
+      "wallSendT": 1787478081732,
+      "latencyMs": 89.97
+    },
+    {
+      "wallSendT": 1787478081734,
+      "latencyMs": 89.64
+    },
+    {
+      "wallSendT": 1787478081739,
+      "latencyMs": 85.61
+    },
+    {
+      "wallSendT": 1787478081734,
+      "latencyMs": 92.02
+    },
+    {
+      "wallSendT": 1787478081734,
+      "latencyMs": 93.18
+    },
+    {
+      "wallSendT": 1787478081734,
+      "latencyMs": 94.8
+    },
+    {
+      "wallSendT": 1787478081736,
+      "latencyMs": 93.44
+    },
+    {
+      "wallSendT": 1787478081734,
+      "latencyMs": 97.97
+    },
+    {
+      "wallSendT": 1787478081734,
+      "latencyMs": 99.9
+    },
+    {
+      "wallSendT": 1787478081743,
+      "latencyMs": 91.93
+    },
+    {
+      "wallSendT": 1787478081647,
+      "latencyMs": 189.92
+    },
+    {
+      "wallSendT": 1787478081748,
+      "latencyMs": 90.48
+    },
+    {
+      "wallSendT": 1787478081745,
+      "latencyMs": 94.81
+    },
+    {
+      "wallSendT": 1787478081763,
+      "latencyMs": 78.06
+    },
+    {
+      "wallSendT": 1787478081769,
+      "latencyMs": 75.09
+    },
+    {
+      "wallSendT": 1787478081758,
+      "latencyMs": 87.75
+    },
+    {
+      "wallSendT": 1787478081741,
+      "latencyMs": 106.86
+    },
+    {
+      "wallSendT": 1787478081752,
+      "latencyMs": 96.78
+    },
+    {
+      "wallSendT": 1787478081776,
+      "latencyMs": 74.7
+    },
+    {
+      "wallSendT": 1787478081781,
+      "latencyMs": 71.88
+    },
+    {
+      "wallSendT": 1787478081755,
+      "latencyMs": 98.25
+    },
+    {
+      "wallSendT": 1787478081760,
+      "latencyMs": 94.33
+    },
+    {
+      "wallSendT": 1787478081783,
+      "latencyMs": 73.06
+    },
+    {
+      "wallSendT": 1787478081750,
+      "latencyMs": 107.1
+    },
+    {
+      "wallSendT": 1787478081792,
+      "latencyMs": 65.72
+    },
+    {
+      "wallSendT": 1787478081789,
+      "latencyMs": 72.7
+    },
+    {
+      "wallSendT": 1787478081787,
+      "latencyMs": 76.34
+    },
+    {
+      "wallSendT": 1787478081771,
+      "latencyMs": 93.42
+    },
+    {
+      "wallSendT": 1787478081798,
+      "latencyMs": 68.13
+    },
+    {
+      "wallSendT": 1787478081805,
+      "latencyMs": 61.52
+    },
+    {
+      "wallSendT": 1787478081774,
+      "latencyMs": 93.59
+    },
+    {
+      "wallSendT": 1787478081802,
+      "latencyMs": 66.46
+    },
+    {
+      "wallSendT": 1787478081807,
+      "latencyMs": 62.44
+    },
+    {
+      "wallSendT": 1787478081795,
+      "latencyMs": 76.17
+    },
+    {
+      "wallSendT": 1787478081779,
+      "latencyMs": 94.37
+    },
+    {
+      "wallSendT": 1787478081810,
+      "latencyMs": 64.83
+    },
+    {
+      "wallSendT": 1787478081820,
+      "latencyMs": 55.01
+    },
+    {
+      "wallSendT": 1787478081785,
+      "latencyMs": 91.74
+    },
+    {
+      "wallSendT": 1787478081816,
+      "latencyMs": 61.77
+    },
+    {
+      "wallSendT": 1787478081823,
+      "latencyMs": 55.66
+    },
+    {
+      "wallSendT": 1787478081827,
+      "latencyMs": 52.85
+    },
+    {
+      "wallSendT": 1787478081814,
+      "latencyMs": 67.4
+    },
+    {
+      "wallSendT": 1787478081835,
+      "latencyMs": 47.14
+    },
+    {
+      "wallSendT": 1787478081800,
+      "latencyMs": 83.14
+    },
+    {
+      "wallSendT": 1787478081844,
+      "latencyMs": 41.26
+    },
+    {
+      "wallSendT": 1787478081845,
+      "latencyMs": 42.09
+    },
+    {
+      "wallSendT": 1787478081833,
+      "latencyMs": 56.18
+    },
+    {
+      "wallSendT": 1787478081840,
+      "latencyMs": 50.57
+    },
+    {
+      "wallSendT": 1787478081824,
+      "latencyMs": 66.77
+    },
+    {
+      "wallSendT": 1787478081766,
+      "latencyMs": 126.33
+    },
+    {
+      "wallSendT": 1787478081857,
+      "latencyMs": 36.2
+    },
+    {
+      "wallSendT": 1787478081831,
+      "latencyMs": 62.86
+    },
+    {
+      "wallSendT": 1787478081850,
+      "latencyMs": 44.67
+    },
+    {
+      "wallSendT": 1787478081819,
+      "latencyMs": 77.24
+    },
+    {
+      "wallSendT": 1787478081862,
+      "latencyMs": 34.93
+    },
+    {
+      "wallSendT": 1787478081852,
+      "latencyMs": 45.74
+    },
+    {
+      "wallSendT": 1787478081869,
+      "latencyMs": 30.4
+    },
+    {
+      "wallSendT": 1787478081855,
+      "latencyMs": 45.66
+    },
+    {
+      "wallSendT": 1787478081864,
+      "latencyMs": 36.66
+    },
+    {
+      "wallSendT": 1787478081859,
+      "latencyMs": 42.73
+    },
+    {
+      "wallSendT": 1787478081873,
+      "latencyMs": 30.5
+    },
+    {
+      "wallSendT": 1787478081871,
+      "latencyMs": 34.19
+    },
+    {
+      "wallSendT": 1787478081839,
+      "latencyMs": 74.53
+    },
+    {
+      "wallSendT": 1787478081847,
+      "latencyMs": 67.68
+    },
+    {
+      "wallSendT": 1787478081882,
+      "latencyMs": 36.22
+    },
+    {
+      "wallSendT": 1787478081875,
+      "latencyMs": 44.37
+    },
+    {
+      "wallSendT": 1787478081887,
+      "latencyMs": 35.34
+    },
+    {
+      "wallSendT": 1787478082617,
+      "latencyMs": 47.37
+    },
+    {
+      "wallSendT": 1787478082623,
+      "latencyMs": 44.21
+    },
+    {
+      "wallSendT": 1787478082639,
+      "latencyMs": 31.97
+    },
+    {
+      "wallSendT": 1787478083675,
+      "latencyMs": 36.83
+    },
+    {
+      "wallSendT": 1787478083683,
+      "latencyMs": 31.82
+    },
+    {
+      "wallSendT": 1787478089172,
+      "latencyMs": 51.84
+    },
+    {
+      "wallSendT": 1787478089176,
+      "latencyMs": 64.51
+    },
+    {
+      "wallSendT": 1787478089181,
+      "latencyMs": 61.32
+    },
+    {
+      "wallSendT": 1787478089201,
+      "latencyMs": 42.53
+    },
+    {
+      "wallSendT": 1787478089179,
+      "latencyMs": 66.85
+    },
+    {
+      "wallSendT": 1787478089187,
+      "latencyMs": 60.1
+    },
+    {
+      "wallSendT": 1787478089199,
+      "latencyMs": 49.86
+    },
+    {
+      "wallSendT": 1787478089192,
+      "latencyMs": 59.15
+    },
+    {
+      "wallSendT": 1787478089195,
+      "latencyMs": 58.9
+    },
+    {
+      "wallSendT": 1787478089204,
+      "latencyMs": 54.53
+    },
+    {
+      "wallSendT": 1787478089217,
+      "latencyMs": 44.81
+    },
+    {
+      "wallSendT": 1787478089211,
+      "latencyMs": 52.35
+    },
+    {
+      "wallSendT": 1787478089214,
+      "latencyMs": 52.93
+    },
+    {
+      "wallSendT": 1787478089195,
+      "latencyMs": 74.98
+    },
+    {
+      "wallSendT": 1787478089220,
+      "latencyMs": 53.48
+    },
+    {
+      "wallSendT": 1787478089220,
+      "latencyMs": 56.74
+    },
+    {
+      "wallSendT": 1787478089222,
+      "latencyMs": 56.79
+    },
+    {
+      "wallSendT": 1787478089187,
+      "latencyMs": 94.38
+    },
+    {
+      "wallSendT": 1787478089232,
+      "latencyMs": 51.82
+    },
+    {
+      "wallSendT": 1787478089184,
+      "latencyMs": 101.35
+    },
+    {
+      "wallSendT": 1787478089229,
+      "latencyMs": 57.65
+    },
+    {
+      "wallSendT": 1787478089227,
+      "latencyMs": 61.72
+    },
+    {
+      "wallSendT": 1787478089243,
+      "latencyMs": 47.36
+    },
+    {
+      "wallSendT": 1787478089249,
+      "latencyMs": 43.3
+    },
+    {
+      "wallSendT": 1787478089206,
+      "latencyMs": 87.62
+    },
+    {
+      "wallSendT": 1787478089253,
+      "latencyMs": 42.24
+    },
+    {
+      "wallSendT": 1787478089241,
+      "latencyMs": 56.35
+    },
+    {
+      "wallSendT": 1787478089217,
+      "latencyMs": 82.18
+    },
+    {
+      "wallSendT": 1787478089257,
+      "latencyMs": 43.14
+    },
+    {
+      "wallSendT": 1787478089232,
+      "latencyMs": 70.02
+    },
+    {
+      "wallSendT": 1787478089245,
+      "latencyMs": 58.98
+    },
+    {
+      "wallSendT": 1787478089236,
+      "latencyMs": 70.05
+    },
+    {
+      "wallSendT": 1787478089271,
+      "latencyMs": 37.35
+    },
+    {
+      "wallSendT": 1787478089269,
+      "latencyMs": 41.84
+    },
+    {
+      "wallSendT": 1787478089239,
+      "latencyMs": 74.26
+    },
+    {
+      "wallSendT": 1787478089251,
+      "latencyMs": 63.96
+    },
+    {
+      "wallSendT": 1787478089283,
+      "latencyMs": 32.9
+    },
+    {
+      "wallSendT": 1787478089260,
+      "latencyMs": 59.87
+    },
+    {
+      "wallSendT": 1787478089255,
+      "latencyMs": 67.53
+    },
+    {
+      "wallSendT": 1787478089273,
+      "latencyMs": 52.55
+    },
+    {
+      "wallSendT": 1787478089281,
+      "latencyMs": 46.46
+    },
+    {
+      "wallSendT": 1787478089294,
+      "latencyMs": 35.67
+    },
+    {
+      "wallSendT": 1787478089264,
+      "latencyMs": 67.08
+    },
+    {
+      "wallSendT": 1787478089267,
+      "latencyMs": 66.3
+    },
+    {
+      "wallSendT": 1787478089291,
+      "latencyMs": 46.11
+    },
+    {
+      "wallSendT": 1787478089279,
+      "latencyMs": 74.4
+    },
+    {
+      "wallSendT": 1787478089301,
+      "latencyMs": 58.33
+    },
+    {
+      "wallSendT": 1787478089288,
+      "latencyMs": 75.05
+    },
+    {
+      "wallSendT": 1787478089307,
+      "latencyMs": 64.22
+    },
+    {
+      "wallSendT": 1787478089311,
+      "latencyMs": 64.05
+    },
+    {
+      "wallSendT": 1787478089315,
+      "latencyMs": 63.05
+    },
+    {
+      "wallSendT": 1787478089319,
+      "latencyMs": 61.07
+    },
+    {
+      "wallSendT": 1787478089286,
+      "latencyMs": 95.52
+    },
+    {
+      "wallSendT": 1787478089295,
+      "latencyMs": 88.91
+    },
+    {
+      "wallSendT": 1787478089317,
+      "latencyMs": 72.05
+    },
+    {
+      "wallSendT": 1787478089275,
+      "latencyMs": 120
+    },
+    {
+      "wallSendT": 1787478089313,
+      "latencyMs": 85.6
+    },
+    {
+      "wallSendT": 1787478089322,
+      "latencyMs": 77.57
+    },
+    {
+      "wallSendT": 1787478089328,
+      "latencyMs": 73.69
+    },
+    {
+      "wallSendT": 1787478089303,
+      "latencyMs": 99.71
+    },
+    {
+      "wallSendT": 1787478089305,
+      "latencyMs": 99.62
+    },
+    {
+      "wallSendT": 1787478089298,
+      "latencyMs": 108.21
+    },
+    {
+      "wallSendT": 1787478089346,
+      "latencyMs": 61.67
+    },
+    {
+      "wallSendT": 1787478089330,
+      "latencyMs": 80.34
+    },
+    {
+      "wallSendT": 1787478089336,
+      "latencyMs": 75.9
+    },
+    {
+      "wallSendT": 1787478089346,
+      "latencyMs": 67.8
+    },
+    {
+      "wallSendT": 1787478089355,
+      "latencyMs": 60.52
+    },
+    {
+      "wallSendT": 1787478089353,
+      "latencyMs": 64.67
+    },
+    {
+      "wallSendT": 1787478089334,
+      "latencyMs": 85.08
+    },
+    {
+      "wallSendT": 1787478089363,
+      "latencyMs": 58.56
+    },
+    {
+      "wallSendT": 1787478089326,
+      "latencyMs": 97.31
+    },
+    {
+      "wallSendT": 1787478089360,
+      "latencyMs": 64.33
+    },
+    {
+      "wallSendT": 1787478089349,
+      "latencyMs": 76.57
+    },
+    {
+      "wallSendT": 1787478089367,
+      "latencyMs": 60.05
+    },
+    {
+      "wallSendT": 1787478089347,
+      "latencyMs": 82.78
+    },
+    {
+      "wallSendT": 1787478089358,
+      "latencyMs": 73.76
+    },
+    {
+      "wallSendT": 1787478089377,
+      "latencyMs": 56.83
+    },
+    {
+      "wallSendT": 1787478089375,
+      "latencyMs": 61.95
+    },
+    {
+      "wallSendT": 1787478089380,
+      "latencyMs": 58.9
+    },
+    {
+      "wallSendT": 1787478089365,
+      "latencyMs": 75.66
+    },
+    {
+      "wallSendT": 1787478089384,
+      "latencyMs": 59.21
+    },
+    {
+      "wallSendT": 1787478089339,
+      "latencyMs": 105.73
+    },
+    {
+      "wallSendT": 1787478089370,
+      "latencyMs": 76.26
+    },
+    {
+      "wallSendT": 1787478089389,
+      "latencyMs": 58.61
+    },
+    {
+      "wallSendT": 1787478089372,
+      "latencyMs": 76.82
+    },
+    {
+      "wallSendT": 1787478089398,
+      "latencyMs": 52.78
+    },
+    {
+      "wallSendT": 1787478089395,
+      "latencyMs": 57.41
+    },
+    {
+      "wallSendT": 1787478089408,
+      "latencyMs": 45.86
+    },
+    {
+      "wallSendT": 1787478089402,
+      "latencyMs": 52.67
+    },
+    {
+      "wallSendT": 1787478089410,
+      "latencyMs": 46.66
+    },
+    {
+      "wallSendT": 1787478089416,
+      "latencyMs": 41.87
+    },
+    {
+      "wallSendT": 1787478089406,
+      "latencyMs": 52.87
+    },
+    {
+      "wallSendT": 1787478089412,
+      "latencyMs": 47.97
+    },
+    {
+      "wallSendT": 1787478089421,
+      "latencyMs": 40.97
+    },
+    {
+      "wallSendT": 1787478089418,
+      "latencyMs": 45.33
+    },
+    {
+      "wallSendT": 1787478089400,
+      "latencyMs": 64.7
+    },
+    {
+      "wallSendT": 1787478089384,
+      "latencyMs": 81.37
+    },
+    {
+      "wallSendT": 1787478089427,
+      "latencyMs": 43.25
+    },
+    {
+      "wallSendT": 1787478089438,
+      "latencyMs": 34.62
+    },
+    {
+      "wallSendT": 1787478089392,
+      "latencyMs": 82.54
+    },
+    {
+      "wallSendT": 1787478089351,
+      "latencyMs": 126.25
+    },
+    {
+      "wallSendT": 1787478089442,
+      "latencyMs": 36.58
+    },
+    {
+      "wallSendT": 1787478089433,
+      "latencyMs": 47.44
+    },
+    {
+      "wallSendT": 1787478089425,
+      "latencyMs": 57.87
+    },
+    {
+      "wallSendT": 1787478089435,
+      "latencyMs": 50.52
+    },
+    {
+      "wallSendT": 1787478089448,
+      "latencyMs": 43.86
+    },
+    {
+      "wallSendT": 1787478089423,
+      "latencyMs": 73.62
+    },
+    {
+      "wallSendT": 1787478089453,
+      "latencyMs": 54.97
+    },
+    {
+      "wallSendT": 1787478089455,
+      "latencyMs": 60.04
+    },
+    {
+      "wallSendT": 1787478089464,
+      "latencyMs": 52.12
+    },
+    {
+      "wallSendT": 1787478089459,
+      "latencyMs": 58.87
+    },
+    {
+      "wallSendT": 1787478089440,
+      "latencyMs": 79.4
+    },
+    {
+      "wallSendT": 1787478089466,
+      "latencyMs": 55.72
+    },
+    {
+      "wallSendT": 1787478089446,
+      "latencyMs": 76.47
+    },
+    {
+      "wallSendT": 1787478089450,
+      "latencyMs": 73.47
+    },
+    {
+      "wallSendT": 1787478089462,
+      "latencyMs": 63.66
+    },
+    {
+      "wallSendT": 1787478089476,
+      "latencyMs": 50.37
+    },
+    {
+      "wallSendT": 1787478089387,
+      "latencyMs": 140.92
+    },
+    {
+      "wallSendT": 1787478089474,
+      "latencyMs": 55
+    },
+    {
+      "wallSendT": 1787478089478,
+      "latencyMs": 52.54
+    },
+    {
+      "wallSendT": 1787478089482,
+      "latencyMs": 50.05
+    },
+    {
+      "wallSendT": 1787478089431,
+      "latencyMs": 102.79
+    },
+    {
+      "wallSendT": 1787478089495,
+      "latencyMs": 39.55
+    },
+    {
+      "wallSendT": 1787478089486,
+      "latencyMs": 50.31
+    },
+    {
+      "wallSendT": 1787478089468,
+      "latencyMs": 68.83
+    },
+    {
+      "wallSendT": 1787478089488,
+      "latencyMs": 50.78
+    },
+    {
+      "wallSendT": 1787478089493,
+      "latencyMs": 47.34
+    },
+    {
+      "wallSendT": 1787478089504,
+      "latencyMs": 37.55
+    },
+    {
+      "wallSendT": 1787478089506,
+      "latencyMs": 36.47
+    },
+    {
+      "wallSendT": 1787478089499,
+      "latencyMs": 44.64
+    },
+    {
+      "wallSendT": 1787478089472,
+      "latencyMs": 72.86
+    },
+    {
+      "wallSendT": 1787478089480,
+      "latencyMs": 65.62
+    },
+    {
+      "wallSendT": 1787478089511,
+      "latencyMs": 35.76
+    },
+    {
+      "wallSendT": 1787478089501,
+      "latencyMs": 46.41
+    },
+    {
+      "wallSendT": 1787478089515,
+      "latencyMs": 35.05
+    },
+    {
+      "wallSendT": 1787478089513,
+      "latencyMs": 37.64
+    },
+    {
+      "wallSendT": 1787478089491,
+      "latencyMs": 61
+    },
+    {
+      "wallSendT": 1787478089519,
+      "latencyMs": 34.66
+    },
+    {
+      "wallSendT": 1787478089521,
+      "latencyMs": 34.36
+    },
+    {
+      "wallSendT": 1787478089508,
+      "latencyMs": 50.42
+    },
+    {
+      "wallSendT": 1787478089531,
+      "latencyMs": 35.75
+    },
+    {
+      "wallSendT": 1787478089529,
+      "latencyMs": 40.06
+    },
+    {
+      "wallSendT": 1787478089533,
+      "latencyMs": 39.4
+    },
+    {
+      "wallSendT": 1787478089543,
+      "latencyMs": 30.46
+    },
+    {
+      "wallSendT": 1787478089993,
+      "latencyMs": 35.87
+    },
+    {
+      "wallSendT": 1787478096388,
+      "latencyMs": 30.58
+    },
+    {
+      "wallSendT": 1787478096393,
+      "latencyMs": 35.24
+    },
+    {
+      "wallSendT": 1787478100934,
+      "latencyMs": 30.86
+    },
+    {
+      "wallSendT": 1787478100943,
+      "latencyMs": 32.43
+    },
+    {
+      "wallSendT": 1787478100950,
+      "latencyMs": 32.49
+    },
+    {
+      "wallSendT": 1787478100937,
+      "latencyMs": 55.73
+    },
+    {
+      "wallSendT": 1787478100950,
+      "latencyMs": 43.62
+    },
+    {
+      "wallSendT": 1787478100953,
+      "latencyMs": 51.36
+    },
+    {
+      "wallSendT": 1787478100975,
+      "latencyMs": 33.04
+    },
+    {
+      "wallSendT": 1787478112673,
+      "latencyMs": 39.98
+    },
+    {
+      "wallSendT": 1787478115991,
+      "latencyMs": 30.37
+    },
+    {
+      "wallSendT": 1787478115992,
+      "latencyMs": 33.98
+    },
+    {
+      "wallSendT": 1787478115991,
+      "latencyMs": 37.29
+    },
+    {
+      "wallSendT": 1787478115991,
+      "latencyMs": 38.58
+    },
+    {
+      "wallSendT": 1787478115992,
+      "latencyMs": 39.75
+    },
+    {
+      "wallSendT": 1787478115991,
+      "latencyMs": 49.75
+    },
+    {
+      "wallSendT": 1787478115991,
+      "latencyMs": 53.13
+    },
+    {
+      "wallSendT": 1787478115997,
+      "latencyMs": 48.07
+    },
+    {
+      "wallSendT": 1787478115994,
+      "latencyMs": 52.55
+    },
+    {
+      "wallSendT": 1787478116008,
+      "latencyMs": 39.96
+    },
+    {
+      "wallSendT": 1787478119399,
+      "latencyMs": 34.51
+    },
+    {
+      "wallSendT": 1787478119395,
+      "latencyMs": 46.85
+    },
+    {
+      "wallSendT": 1787478119408,
+      "latencyMs": 37.03
+    },
+    {
+      "wallSendT": 1787478119402,
+      "latencyMs": 45.8
+    },
+    {
+      "wallSendT": 1787478119395,
+      "latencyMs": 55.71
+    },
+    {
+      "wallSendT": 1787478119418,
+      "latencyMs": 34.94
+    },
+    {
+      "wallSendT": 1787478119406,
+      "latencyMs": 50.33
+    },
+    {
+      "wallSendT": 1787478119416,
+      "latencyMs": 41.8
+    },
+    {
+      "wallSendT": 1787478119424,
+      "latencyMs": 38.19
+    },
+    {
+      "wallSendT": 1787478119433,
+      "latencyMs": 30.95
+    },
+    {
+      "wallSendT": 1787478119436,
+      "latencyMs": 32.74
+    },
+    {
+      "wallSendT": 1787478119439,
+      "latencyMs": 34.44
+    },
+    {
+      "wallSendT": 1787478119414,
+      "latencyMs": 63.07
+    },
+    {
+      "wallSendT": 1787478119406,
+      "latencyMs": 72.81
+    },
+    {
+      "wallSendT": 1787478119442,
+      "latencyMs": 38.54
+    },
+    {
+      "wallSendT": 1787478119445,
+      "latencyMs": 37.16
+    },
+    {
+      "wallSendT": 1787478119445,
+      "latencyMs": 38.66
+    },
+    {
+      "wallSendT": 1787478119414,
+      "latencyMs": 71.24
+    },
+    {
+      "wallSendT": 1787478119427,
+      "latencyMs": 59.13
+    },
+    {
+      "wallSendT": 1787478119452,
+      "latencyMs": 35.44
+    },
+    {
+      "wallSendT": 1787478119447,
+      "latencyMs": 41.62
+    },
+    {
+      "wallSendT": 1787478119450,
+      "latencyMs": 40.45
+    },
+    {
+      "wallSendT": 1787478119430,
+      "latencyMs": 61.68
+    },
+    {
+      "wallSendT": 1787478119458,
+      "latencyMs": 35.04
+    },
+    {
+      "wallSendT": 1787478119461,
+      "latencyMs": 39.54
+    },
+    {
+      "wallSendT": 1787478119471,
+      "latencyMs": 31.53
+    },
+    {
+      "wallSendT": 1787478119430,
+      "latencyMs": 80.11
+    },
+    {
+      "wallSendT": 1787478119464,
+      "latencyMs": 65.05
+    },
+    {
+      "wallSendT": 1787478119456,
+      "latencyMs": 89.15
+    },
+    {
+      "wallSendT": 1787478119481,
+      "latencyMs": 67.27
+    },
+    {
+      "wallSendT": 1787478119520,
+      "latencyMs": 46.63
+    },
+    {
+      "wallSendT": 1787478119543,
+      "latencyMs": 32.17
+    },
+    {
+      "wallSendT": 1787478119527,
+      "latencyMs": 49.36
+    },
+    {
+      "wallSendT": 1787478119547,
+      "latencyMs": 31.32
+    },
+    {
+      "wallSendT": 1787478119537,
+      "latencyMs": 42.86
+    },
+    {
+      "wallSendT": 1787478119549,
+      "latencyMs": 31.68
+    },
+    {
+      "wallSendT": 1787478119525,
+      "latencyMs": 57.03
+    },
+    {
+      "wallSendT": 1787478119540,
+      "latencyMs": 43.83
+    },
+    {
+      "wallSendT": 1787478119556,
+      "latencyMs": 31.3
+    },
+    {
+      "wallSendT": 1787478119421,
+      "latencyMs": 167.53
+    },
+    {
+      "wallSendT": 1787478119488,
+      "latencyMs": 102.46
+    },
+    {
+      "wallSendT": 1787478119554,
+      "latencyMs": 37.81
+    },
+    {
+      "wallSendT": 1787478119566,
+      "latencyMs": 32.05
+    },
+    {
+      "wallSendT": 1787478119519,
+      "latencyMs": 82.43
+    }
+  ],
+  "pgStatSamples": []
+}
