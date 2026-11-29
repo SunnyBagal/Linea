@@ -13,7 +13,7 @@ export function AuthShell({ children }: { children: ReactNode }) {
       <main className="relative z-10 order-last flex flex-1 flex-col items-center justify-center gap-5 px-5 py-9 lg:order-first">
         <div className="ln-card ln-rise w-full max-w-[430px]">
           <Link href="/" className="mb-6 flex w-fit items-center gap-2.5">
-            <LineaLogo size={32} />
+            <LineaLogo size={24} />
             <span className="ln-display text-lg font-semibold tracking-tight">Linea</span>
           </Link>
           {children}

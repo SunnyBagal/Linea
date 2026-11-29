@@ -39,7 +39,7 @@ export default function LandingPage() {
       {/* ================= NAV ================= */}
       <header className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
         <Link href="/" className="flex items-center gap-3">
-          <LineaLogo size={40} />
+          <LineaLogo size={28} />
           <span className="ln-display text-[22px] font-semibold tracking-tight">Linea</span>
         </Link>
         <nav className="flex items-center gap-7">
