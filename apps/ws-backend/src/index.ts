@@ -5,10 +5,6 @@ import { prisma as prismaClient } from '@repo/db/client';
 import { WsMessageSchema } from '@repo/common/types';
 import http from 'http';
 
-// Comma-separated allowlist. When unset (local dev) or for non-browser
-// clients with no Origin header, connections are allowed — so this only
-// enforces once CORS_ORIGINS is configured in prod. Token auth is unchanged
-// and still happens in the 'connection' handler below.
 const allowedOrigins = (process.env.CORS_ORIGINS ?? "")
   .split(",")
   .map((origin) => origin.trim())

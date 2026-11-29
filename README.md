@@ -72,7 +72,8 @@ Curiosity about how it worked eventually turned into a decision to build one mys
 - TypeScript throughout
 
 **Backend**
-- Two Express services: one HTTP API, one WebSocket server
+- `http-backend`: Express HTTP API
+- `ws-backend`: plain Node `http` server using the `ws` library
 - JWT authentication with argon2id password hashing
 
 **Data**
@@ -85,6 +86,55 @@ Curiosity about how it worked eventually turned into a decision to build one mys
 ---
 
 ## Architecture
+
+```mermaid
+flowchart LR
+  subgraph Vercel["Browser · Next.js on Vercel"]
+    UI["CanvasBoard UI"]
+    Undo["Undo stack"]
+    Fold["foldOps O(n) replay"]
+    TT["stateAtSeq time travel"]
+    Live["applyOp live ops"]
+  end
+
+  subgraph Shared["Shared packages"]
+    Zod["@repo/common Zod schemas"]
+    Prisma["@repo/db Prisma client"]
+  end
+
+  subgraph Railway["Railway"]
+    HTTP["http-backend · Express REST"]
+    WS["ws-backend · Node ws"]
+    Seq["Tx: currentSeq++ then insert"]
+    BC["Broadcast + op_ack"]
+  end
+
+  subgraph Neon["Neon PostgreSQL"]
+    Room["Room.currentSeq"]
+    OpLog["Operation log append-only"]
+    Users["Users, Rooms, Chats"]
+  end
+
+  UI -->|"auth, rooms (REST)"| HTTP
+  UI -->|"GET /operations"| HTTP
+  HTTP -->|"ops ordered by seq"| Fold
+  Fold --> UI
+  TT -->|"filter seq, fold"| UI
+  UI -->|"op frame (JWT)"| WS
+  Undo -->|"compensating op"| WS
+  WS -->|"validate"| Zod
+  WS --> Seq
+  Seq -->|"row lock"| Room
+  Seq -->|"unique roomId+seq"| OpLog
+  Seq --> BC
+  BC -->|"sequenced op"| Live
+  Live --> UI
+  HTTP --> Prisma
+  Prisma --> Users
+  Prisma --> OpLog
+```
+
+Source: [`docs/architecture.mmd`](docs/architecture.mmd)
 
 ### The operation log
 
@@ -184,7 +234,7 @@ graphite/
 ├── apps/
 │   ├── web/            Next.js frontend
 │   ├── http-backend/   Express HTTP API (auth, rooms, operation history)
-│   └── ws-backend/     Express WebSocket server (live sync)
+│   └── ws-backend/     Node http + ws WebSocket server (live sync)
 └── packages/
     ├── common/         Shared Zod schemas and inferred types
     ├── db/             Prisma schema and client
